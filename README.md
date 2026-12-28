@@ -28,7 +28,7 @@ Compiler for code verification (e.g., MinGW for Windows)
 
 Clone the repository:
 
-git clone https://github.com/MoatazAbdelaziz-21/pedal-Acceleration-.git
+git clone https://github.com/almotaz-abdelaziz/pedal-Acceleration-.git
 
 Open MATLAB and navigate to the project directory.
 
